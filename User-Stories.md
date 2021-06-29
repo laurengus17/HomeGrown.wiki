@@ -33,3 +33,19 @@
 * As a logged in user I want to comment on the plant 
 
 ## User Page
+* As a logged in user I would like to easily navigate to my profile page
+* I would like to see the plants I have listed myself and be able to edit or delete them
+* I would like to be able to edit my own profile information and/or photo
+* I would like to see what is on my wishlist and have the option of removing a plant from it
+
+## Greenhouse 
+* As a logged in user I would like to see what I am growing in my greenhouse 
+* I would like to be able to remove a plant from the greenhouse 
+
+## Friends Page
+* As a logged in user I would like to see a list of my friends
+* I would like the option of removing a friend
+* I would like to search for other friends and be able to add them 
+
+## Single Friend Page
+* When I click a friend's photo I would like to be redirected to their greenhouse
