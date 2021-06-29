@@ -10,6 +10,8 @@ Light Green: #9DC88D
 
 Purple: #5f2c3e
 
+Light Purple: #D1ADCC
+
 
 ## Font(s):
 
