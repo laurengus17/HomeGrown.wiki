@@ -19,3 +19,17 @@
 * When I click the logout button I want to be redirected to the home page
 
 ## Home Page 
+* As a logged in user I want to see my User drop-down on the navigation bar. 
+* As any user I want to see a few curated lists of plants and the option to browse all categories.
+* As any user I would like to use the search bar 
+
+## Browse All/Category Page
+* As any user I would like to navigate through a page listing all plants but organized by category
+* As a logged in user I would like the option to add a new plant if I do not see the one I am looking for
+
+## Plant Page
+* As any user I would like to see the a specific plant listing page with both information about the plant and users' comments listed below
+* As a logged in user I want to be able to add the plant to my wishlist or greenhouse 
+* As a logged in user I want to comment on the plant 
+
+## User Page
