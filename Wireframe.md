@@ -5,13 +5,13 @@
 ## Browse All
 ![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/2-Browse-All-Page-139992536-1624932021.png)
 ## Add A Plant Modal
-![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/3-Add-A-Plant-Modal-140033087-1624925846.png)
+![](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-29%20at%208.08.15%20AM.png)
 ## Category Page
 ![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/4-Category-Page-140032969-1624932038.png)
 ## Search Results
 ![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/5-Search-Results-Page-140033217-1624932045.png)
 ## Plant Page
-![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/6-Plant-Page-139992538-1624932055.png)
+![](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-29%20at%208.08.38%20AM.png)
 ## Comment Modal
 ![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/7-Comment-Modal-140033237-1624926960.png)
 ## User Profile Page
