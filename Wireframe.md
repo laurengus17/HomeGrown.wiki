@@ -9,15 +9,15 @@
 ## Category Page
 ![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/4-Category-Page-140032969-1624932038.png)
 ## Search Results
-https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/5-Search-Results-Page-140033217-1624932045.png
+![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/5-Search-Results-Page-140033217-1624932045.png)
 ## Plant Page
-https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/6-Plant-Page-139992538-1624932055.png
+![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/6-Plant-Page-139992538-1624932055.png)
 ## Comment Modal
-https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/7-Comment-Modal-140033237-1624926960.png
+![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/7-Comment-Modal-140033237-1624926960.png)
 ## User Profile Page
-https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/8-User-Profile-Page-139992451-1624932065.png
+![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/8-User-Profile-Page-139992451-1624932065.png)
 ## Edit User Modal
-https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/9-Edit-User-Modal-140033262-1624928648.png
+![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/9-Edit-User-Modal-140033262-1624928648.png)
 ## Greenhouse Page
 ![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/10-Greenhouse-Page-139992535-1624932076.png)
 ## All Friends Page
