@@ -21,6 +21,6 @@
 ## Greenhouse Page
 ![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/10-Greenhouse-Page-139992535-1624932076.png)
 ## All Friends Page
-![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/12-All-Friends-Page-140032968-1624933390.png)
+![](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-29%20at%209.03.07%20AM.png)
 ## Single Friend Page
-![](https://github.com/laurengus17/images/blob/main/UXPin-Images-Home_Grown/13-Single-Friend-Page-140033337-1624932206.png)
+![](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-29%20at%209.02.46%20AM.png)
