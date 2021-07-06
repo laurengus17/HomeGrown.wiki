@@ -1,1 +1,1 @@
-![](https://github.com/laurengus17/images/blob/main/Home%20Grown%20(1).png)
+![](https://github.com/laurengus17/images2/blob/main/Home%20Grown.png)
