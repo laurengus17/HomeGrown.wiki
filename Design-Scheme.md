@@ -15,6 +15,6 @@ Light Purple: #D1ADCC
 
 ## Font(s):
 
-Volkorn
+Headers: Alegreya
 
-Roboto
+Body: Roboto
